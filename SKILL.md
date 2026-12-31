@@ -37,7 +37,7 @@ If the user suspects missing months or tools:
 ## Step 2: Align Style in 10 Seconds
 
 Ask the user (or accept directly if already stated):
-1. **Visual style keywords** (2–3 words, e.g., *Anime / Makoto Shinkai*, *Monument Valley / Animal Crossing*, *Persona 5 Phantom Thieves*, *Pixel Guofeng RPG*, *Vintage Travel Passport*, *Ink Wash Mountain*).
+1. **Visual style keywords** (2–3 words, e.g., *Retro Newspaper Gazette / Pen-and-Ink Engraving*, *Swiss Architectural Editorial*, *Braun Industrial Minimal*, *Monument Valley 3D*, *High-Contrast Comic*, *Pixel Map*). Match the user's personality and tone — default to crisp, understated editorial copy rather than overly cute titles unless the user specifically asks for a cute/anime style.
 2. **Avoid list** (optional, e.g., *no sci-fi tech vibe*, *no dark mode*).
 3. **Default poster signature** (custom nickname/handle, defaults to an anonymous traveler name).
 
@@ -53,7 +53,8 @@ Output a **single self-contained HTML file** (zero external CDNs, works 100% off
    - Giant `Total Tokens` + `Equivalent API Value (USD)` + 4 core metrics (`Active Days`, `Cache Hit %`, `N Devices`, `Total Turns`).
    - Top header with quick jumps: `Jump to 3D Stage` & `Generate Long Poster`.
 2. **Act 2 · Frontier Model Roster (Top 8)**:
-   - Give each model family a distinct, theme-matched emblem/mascot (e.g., coral crab/starburst for Claude, jade rosette for OpenAI, twin-star gem for Gemini).
+   - **Default sort by Token volume descending**, with a clean toggle to switch to Equivalent USD sorting.
+   - Give each model family a distinct, theme-matched emblem (e.g., crab/starburst for Claude, rosette for OpenAI, twin-star compass for Gemini).
    - Display real **Tokens, Equivalent USD, First–Last Active Dates, and Active Days** per model, plus a seasonal progression timeline.
 3. **Act 3 · Deep Circadian Rhythm & Real-World Scale**:
    - 24-hour activity chart highlighting `avg_start`, `peak_hour`, `avg_end`, `late_night_days` (00:00–05:00), `latest_stay_up`, `longest_streak`, and `Top 5 Busiest Days`.

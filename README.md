@@ -2,17 +2,18 @@
 
 Turn a full year of local AI coding logs (**Claude Code, Codex, Antigravity, Cursor, OpenCode, Hermes, Gemini CLI**) into a bespoke, interactive **3D single-file HTML report + `1440×3840` shareable long poster** — **100% locally computed, zero raw chat uploads, zero privacy leaks.**
 
-**Live Interactive Demos / 在线示范站（同一份数据，4 套风格一键切换）**：
-- **Anime Edition ·《我的算力物语》**：https://ai2026.demo.goutuizi.top
-- **Monument Valley Edition ·《云上群岛》**：https://ai2026.demo.goutuizi.top/island/
-- **Persona 5 Edition · `TAKE YOUR TOKENS`**：https://ai2026.demo.goutuizi.top/p5/
-- **Pixel Guofeng RPG ·《算力江湖录》**：https://ai2026.demo.goutuizi.top/pixel/
+**Live Interactive Demos / 在线示范站（同一份数据，5 套风格切换）**：
+- **The Compute Gazette ·《2026 算力号外》（默认推荐，报刊版画风）**：https://ai2026.demo.goutuizi.top
+- **Minimal 3D Islands ·《云上群岛》**：https://ai2026.demo.goutuizi.top/island/
+- **High-Contrast Comic · 红黑漫画版**：https://ai2026.demo.goutuizi.top/p5/
+- **Pixel Map · 像素年鉴版**：https://ai2026.demo.goutuizi.top/pixel/
+- **Bright Illustration · 晴空插画版**：https://ai2026.demo.goutuizi.top/anime/
 
-| Anime Edition (《我的算力物语》) | Monument Valley Edition (《云上群岛》) |
+| The Compute Gazette · 报刊头版 (Default) | The Compute Gazette · 3D 算力版画城 |
 | :---: | :---: |
-| ![Anime Edition Demo](assets/demo-anime.webp) | ![Monument Valley Edition Demo](assets/demo-island.webp) |
-| **Persona 5 Edition (`TAKE YOUR TOKENS`)** | **Pixel Guofeng RPG (《算力江湖录》)** |
-| ![Persona 5 Edition Demo](assets/demo-p5.webp) | ![Pixel Guofeng RPG Demo](assets/demo-pixel.webp) |
+| ![Gazette Cover Demo](assets/demo-gazette.webp) | ![Gazette 3D City Demo](assets/demo-gazette-city.webp) |
+| **Minimal 3D Islands (《云上群岛》)** | **High-Contrast Comic (红黑漫画版)** |
+| ![Monument Valley Edition Demo](assets/demo-island.webp) | ![High-Contrast Comic Demo](assets/demo-p5.webp) |
 
 ---
 
@@ -20,7 +21,7 @@ Turn a full year of local AI coding logs (**Claude Code, Codex, Antigravity, Cur
 
 - **Deterministic Collection, Creative Presentation**：
   - **Data layer (`scripts/collect.py`)** is pure zero-dependency Python: handles `.jsonl.zst` compressed Codex logs, 5-tuple fork replay deduplication, Claude `message.id` deduplication, TokenTracker history backfill, multi-machine `--ssh` aggregation, and 24-hour circadian rhythm stats.
-  - **Visual layer (`SKILL.md`)** locks the proven 5-act skeleton, 3D usability rules, and `1440×3840` poster spec, while letting your AI agent freely create **any visual style you want** (Anime, Monument Valley, Persona 5, Pixel Guofeng RPG, Travel Passport, Ink Wash Mountains, etc.).
+  - **Visual layer (`SKILL.md`)** locks the proven 5-act skeleton, 3D usability rules, Token-volume default ranking, and `1440×3840` poster spec, while letting your AI agent freely create **any visual style you want** (Retro Newspaper Gazette, Swiss Architectural Editorial, Industrial Minimal, Monument Valley 3D, High-Contrast Comic, Pixel Map, etc.).
 - **Privacy First / 隐私优先**：
   - Outputs only anonymized numeric aggregates (`device_count`, daily/hourly counts, model totals). **Never saves hostnames, file paths, usernames, or conversation text.**
   - Built-in `scripts/privacy_check.py` scans the final HTML before you share it.
@@ -33,7 +34,7 @@ Turn a full year of local AI coding logs (**Claude Code, Codex, Antigravity, Cur
 
 Send this prompt to **Codex, Claude Code, Antigravity, OpenClaw, or Cursor**:
 
-> Read `SKILL.md` from `https://github.com/ketchupz1999/ai-wrapped`, collect my 2026 AI usage locally with `scripts/collect.py`, verify privacy with `scripts/privacy_check.py`, and generate my personal 2026 AI Wrapped HTML + long poster in **[Anime / Monument Valley / Persona 5 / Pixel RPG]** style.
+> Read `SKILL.md` from `https://github.com/ketchupz1999/ai-wrapped`, collect my 2026 AI usage locally with `scripts/collect.py`, verify privacy with `scripts/privacy_check.py`, and generate my personal 2026 AI Wrapped HTML + long poster in **[Newspaper Gazette / Swiss Editorial / Minimal 3D / High-Contrast Comic]** style.
 
 ### Option 2: Install as a local Agent Skill
 
