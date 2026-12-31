@@ -1,6 +1,11 @@
 # AI Wrapped · Personal AI Coding Year-in-Review Skill
 
-Turn a full year of local AI coding logs (**Claude Code, Codex, Antigravity, Cursor, OpenCode, Hermes, Gemini CLI**) into a bespoke, interactive **3D single-file HTML report + `1440×3840` shareable long poster** — **100% locally computed, zero raw chat uploads, zero privacy leaks.**
+Turn a full year of local AI coding logs (**Claude Code, Codex, Antigravity, Cursor, OpenCode, Hermes, Gemini CLI**) into:
+1. A bespoke, interactive **3D single-file HTML report + `1440×3840` long poster**
+2. **5 × `1080×1440` (3:4) social carousel cards** (Douyin / Xiaohongshu / X / WeChat Moments)
+3. An **18-second `1080×1920` (9:16, 30fps) animated vertical MP4 reel** (Douyin / Reels / Shorts ready, with dark safe-zone framing & animated 3D city growth)
+
+**100% locally computed, zero raw chat uploads, zero privacy leaks.**
 
 **Live Interactive Demos / 在线示范站（同一份数据，5 套风格切换）**：
 - **The Compute Gazette ·《2026 算力号外》（默认推荐，报刊版画风）**：https://ai2026.demo.goutuizi.top
@@ -34,7 +39,7 @@ Turn a full year of local AI coding logs (**Claude Code, Codex, Antigravity, Cur
 
 Send this prompt to **Codex, Claude Code, Antigravity, OpenClaw, or Cursor**:
 
-> Read `SKILL.md` from `https://github.com/ketchupz1999/ai-wrapped`, collect my 2026 AI usage locally with `scripts/collect.py`, verify privacy with `scripts/privacy_check.py`, and generate my personal 2026 AI Wrapped HTML + long poster in **[Newspaper Gazette / Swiss Editorial / Minimal 3D / High-Contrast Comic]** style.
+> Read `SKILL.md` from `https://github.com/ketchupz1999/ai-wrapped`, collect my 2026 AI usage locally with `scripts/collect.py`, verify privacy with `scripts/privacy_check.py`, and generate my personal 2026 AI Wrapped HTML + long poster + 5 social cards + 18s 9:16 vertical MP4 reel (`scripts/render_reel.py`) in **[Newspaper Gazette / Swiss Editorial / Minimal 3D / High-Contrast Comic]** style.
 
 ### Option 2: Install as a local Agent Skill
 
@@ -62,6 +67,9 @@ python3 scripts/collect.py --year 2026 --ssh home,dev-server --out wrapped_data.
 
 # Audit any generated HTML before publishing
 python3 scripts/privacy_check.py my-wrapped.html --forbid "my-company,my-host"
+
+# Render 5x 3:4 social cards + 18s 9:16 vertical animated MP4 reel (requires playwright + ffmpeg)
+python3 scripts/render_reel.py --data wrapped_data.json --out ./social-pack
 ```
 
 ---
@@ -87,6 +95,7 @@ ai-wrapped/
 ├── SKILL.md                  # Agent Skill instructions (fixed 5-act skeleton + creative rules)
 ├── scripts/
 │   ├── collect.py            # Zero-dependency Python collector (local + optional --ssh)
+│   ├── render_reel.py        # 5x 3:4 social cards + 18s 9:16 vertical animated MP4 reel renderer
 │   └── privacy_check.py      # Pre-share privacy & external-CDN scanner
 ├── assets/                   # Anonymized demo screenshots
 ├── README.md

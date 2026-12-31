@@ -570,7 +570,7 @@ def merge_and_anonymize(raw_list, year):
             late_nights[d] = (max(x[0] for x in ln), sum(x[1] for x in ln))
 
     top_models = []
-    for m, b in sorted(models_sum.items(), key=lambda x: -x[1]["cost"])[:12]:
+    for m, b in sorted(models_sum.items(), key=lambda x: (-x[1]["total"], -x[1]["cost"]))[:12]:
         dm = model_days.get(m, {})
         ds = sorted(dm.keys())
         top_models.append({

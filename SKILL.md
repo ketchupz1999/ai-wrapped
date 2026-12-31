@@ -85,3 +85,21 @@ Before delivering the HTML to the user, **always** run:
 2. **Syntax & Headless Browser Visual Inspection**:
    - Validate JS syntax with `node` and confirm zero console errors in headless Chrome.
    - Capture & visually inspect screenshots at **`1280×720`** (all 5 acts + 3D tool-color/top-down/skyline views), **`390×844`** mobile, and the exported **`1440×3840` PNG** thumbnail. Fix any overlap, clipping, or unreadable text before delivery.
+
+---
+
+## Step 5: Generate 3:4 Social Carousel Cards & 9:16 Animated Vertical Reel (Douyin / Reels / Shorts)
+
+Long posters (`1440×3840`) get cropped on vertical video platforms (Douyin / TikTok / Reels / Shorts). Offer or run the built-in deterministic renderer directly on `wrapped_data.json`:
+
+```bash
+# Generates 5x 1080x1440 (3:4) PNG cards + 18s 1080x1920 (9:16, 30fps) animated MP4 reel (~15 seconds)
+python3 scripts/render_reel.py --data wrapped_data.json --out ./social-pack
+```
+
+Optional flags:
+- `--hero /path/to/custom-hero.webp` — embed a custom AI-generated cover illustration (otherwise uses the built-in architectural engraving SVG).
+- `--site-url "example.com"` — display your interactive demo link on Card 5 & the closing video frame.
+- `--cards-only` — output only the 5 `3:4` carousel PNGs if `ffmpeg` is not installed.
+
+**Customizing the video style**: `scripts/render_reel.py` renders frames deterministically via HTML5 Canvas + `ffmpeg` stdin pipe with **dark safe-zone top/bottom bands** (so white mobile platform UI never overlaps the content). If the user wants the 9:16 reel in another visual theme (e.g., Monument Valley, Swiss Minimal, High-Contrast Comic), adapt the canvas beat functions in `scripts/render_reel.py` while keeping the `1080×1920` safe zones and 5-beat pacing.
